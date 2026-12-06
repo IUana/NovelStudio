@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  /* Sudowrite-inspired Literary Warm Palette */
+  --paper: #FCFBF9;
+  --sidebar: #F7F6F3;
+  --surface: #FFFFFF;
+  --surface-muted: #F2EFE9;
+  --ink: #26231E;
+  --ink-secondary: #5C574F;
+  --ink-muted: #8E887E;
+  --border-hairline: rgba(38, 35, 30, 0.075);
+  --border-strong: rgba(38, 35, 30, 0.14);
+
+  /* Muted Indigo/Violet Accent */
+  --accent-indigo: #5654C7;
+  --accent-indigo-hover: #4745B3;
+  --accent-indigo-soft: #EEF0FC;
+  --accent-indigo-border: rgba(86, 84, 199, 0.24);
+
+  /* Soft Diff Semantics: Sage Green & Muted Rose */
+  --diff-add-bg: #E6F2EA;
+  --diff-add-text: #225B3A;
+  --diff-add-border: rgba(34, 91, 58, 0.24);
+  --diff-del-bg: #FCEBEC;
+  --diff-del-text: #98323B;
+  --diff-del-border: rgba(152, 50, 59, 0.22);
+
+  /* Fonts */
+  --font-serif-cn: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans-cn: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono-code: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, ui-monospace, monospace;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-sidebar: var(--sidebar);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-ink: var(--ink);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-indigo-accent: var(--accent-indigo);
+  --color-indigo-soft: var(--accent-indigo-soft);
+  --font-serif: var(--font-serif-cn);
+  --font-sans: var(--font-sans-cn);
+  --font-mono: var(--font-mono-code);
+}
+
+* {
+  border-color: var(--border-hairline);
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--sidebar);
+  color: var(--ink);
+  font-family: var(--font-sans-cn);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Literary Manuscript Typography */
+.literary-prose {
+  font-family: var(--font-serif-cn);
+  color: #24211C;
+  line-height: 1.92;
+  letter-spacing: 0.015em;
+  font-size: 1.075rem;
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(60, 55, 46, 0.14);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(60, 55, 46, 0.26);
+}
+
+/* Soft Pulse Highlight for Bidirectional Paragraph Jump */
+@keyframes paragraph-flash {
+  0% {
+    background-color: rgba(86, 84, 199, 0.16);
+  }
+  100% {
+    background-color: rgba(86, 84, 199, 0.05);
+  }
+}
+
+.pid-linked-active {
+  animation: paragraph-flash 1.2s ease-out forwards;
+}

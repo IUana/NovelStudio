@@ -1,0 +1,1 @@
+"""AI Novel Studio：多 Agent 长篇小说创作系统。设计见 DESIGN.md。"""

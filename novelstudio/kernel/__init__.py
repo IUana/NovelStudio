@@ -1,0 +1,1 @@
+"""从 MyAgent 原样拷来的内核快照（agent / llm / tools / session / compaction）。fork 时在这里记下日期；只改这里的话，记得同步回 MyAgent。"""
