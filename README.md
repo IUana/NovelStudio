@@ -1,6 +1,12 @@
-# AI Novel Studio
+<p align="center">
+  <img src="./docs/images/logo.png" alt="NovelStudio Logo" width="240" />
+</p>
 
-多 Agent 协作的长篇小说创作系统与可视化工作台。
+<h1 align="center">AI Novel Studio</h1>
+
+<p align="center">
+  多 Agent 协作的长篇小说创作系统与可视化工作台
+</p>
 
 它并非「一句话生成一篇小说」，而是围绕 **结构化时态设定记忆（Temporal Canon）** 与 **确定性状态机 + 上下文隔离的多 Agent 协作** 构建的完整长篇生产流水线：支持从零策划、残稿/提纲续写接管、逐章「规划 → 写稿 → 审校 → 回灌」、改设定跨章连锁修复（Impact Sweep），以及多部连载（续作 / 前传 / 单元剧）的跨部视角隔离。
 

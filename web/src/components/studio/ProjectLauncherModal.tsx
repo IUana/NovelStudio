@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useRef, useState } from "react";
+import Image from "next/image";
 import {
   Sparkles,
   FileUp,
@@ -11,7 +12,6 @@ import {
   CheckCircle2,
   X,
   Loader2,
-  BookPlus,
   FileText,
 } from "lucide-react";
 import { useStudioStore } from "@/store/useStudioStore";
@@ -198,8 +198,14 @@ export function ProjectLauncherModal() {
         {/* Top Modal Header */}
         <div className="flex items-center justify-between border-b border-black/[0.06] bg-white px-6 py-4">
           <div className="flex items-center gap-2.5">
-            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#EEF0FC] text-[#5654C7]">
-              <BookPlus className="h-4 w-4" />
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-black/[0.08] bg-[#F6F5F0] p-1.5">
+              <Image
+                src="/logo-mark.png"
+                alt="NovelStudio"
+                width={24}
+                height={24}
+                className="h-6 w-6 object-contain"
+              />
             </span>
             <div>
               <h2 className="font-serif text-base font-bold text-[#26231E]">

@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import {
   BookOpen,
   Clapperboard,
@@ -143,8 +144,32 @@ export function TopCapsuleBar() {
   return (
     <header className="relative z-30 flex h-13 shrink-0 items-center justify-between px-3 pt-1.5 pb-1">
       <div className="flex w-full items-center justify-between gap-2 overflow-x-auto rounded-2xl border border-black/[0.07] bg-white/90 px-2.5 py-1.5 shadow-[0_2px_12px_rgba(38,35,30,0.045)] backdrop-blur-md">
-        {/* Left: Multi-Book Switcher + New/Continuation Button + View Switch */}
+        {/* Left: Brand Mark + Multi-Book Switcher + New/Continuation Button + View Switch */}
         <div className="flex shrink-0 items-center gap-1.5 whitespace-nowrap">
+          {/* NovelStudio Brand Mark */}
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <button
+                onClick={() => {
+                  setWorkspaceMode("writer");
+                  setCenterView("chapter");
+                }}
+                aria-label="NovelStudio"
+                className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-xl border border-black/[0.08] bg-[#F6F5F0] p-1 transition-colors hover:bg-[#EFECE4] cursor-pointer"
+              >
+                <Image
+                  src="/logo-mark.png"
+                  alt="NovelStudio"
+                  width={20}
+                  height={20}
+                  className="h-5 w-5 object-contain"
+                  priority
+                />
+              </button>
+            </TooltipTrigger>
+            <TooltipContent>NovelStudio · 返回当前章节写作台</TooltipContent>
+          </Tooltip>
+
           {/* Bookshelf Switcher Dropdown */}
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
